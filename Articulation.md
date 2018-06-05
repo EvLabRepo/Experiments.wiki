@@ -43,7 +43,7 @@ Example:
 **(if spare time)**  
 5th run:  Articulation('<subjID_again>', etc, 1)  
 Subject Instructions  
-experiment is somewhat strange. You will watch videos of a blonde woman singing, speaking, humming, making faces, and moving her hands. After each video, there will be a few seconds where the screen says, "Repeat." Your job is to repeat what the woman has done while staying as still as possible; it's helpful to clench your jaw. For the hand movements, you can move your hand normally (because we're only recording your hands).  
+'This experiment is somewhat strange. You will watch videos of a blonde woman singing, speaking, humming, making faces, and moving her hands. After each video, there will be a few seconds where the screen says, "Repeat." Your job is to repeat what the woman has done while staying as still as possible; it's helpful to clench your jaw. For the hand movements, you can move your hand normally (because we're only recording your hands).  
 
 
 **Anything weird?**  
