@@ -1,5 +1,5 @@
 **Brief description**          
-TIMING - WITHOUT FOREIGN CONDITION <enter>
+TIMING - WITHOUT FOREIGN CONDITION   
 Trial blocks: 12 (18 seconds each)
 Fixation blocks: 4 (12 seconds each)
 Total runtime: 264 seconds (4:24)
