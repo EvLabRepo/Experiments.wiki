@@ -36,7 +36,7 @@ The run number. Only used for naming the mat file that stores run information.
 Example:  
 
 
-**AliceLongPassages('subj491','English', 1)**  
+AliceLongPassages('subj491','English', 1)  
 
 
 
