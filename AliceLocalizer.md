@@ -1,4 +1,4 @@
-**Brief description  **
+**Brief description**
 TIMING - WITHOUT FOREIGN CONDITION  
 Trial blocks: 12 (18 seconds each)  
 Fixation blocks: 4 (12 seconds each)  
@@ -17,7 +17,7 @@ IPS for TR=2: 126
 Franklin: Shared/ev/0_LOCALIZERS/AliceLocalizer/  
 
 
-**Function Call  **
+**Function Call**
 MATLAB: AliceLocalizer(subjectID, mainLanguage, foreignLanguage, list, run, conditionOrder, randSeed)  
 
 
@@ -58,7 +58,7 @@ Seeds the random number generator. It's only required on the first run. If you u
 
 
 
-**Typical order of function calls  **
+**Typical order of function calls**
 3-condition version (with foreign language)  
 AliceLocalizer('test01', 'Russian', 'Afrikaans', 1, 1, 1, 123)  
 AliceLocalizer('test01', 'Russian', 'Afrikaans', 1, 2, 2, 123)  
@@ -70,5 +70,5 @@ AliceLocalizer('test01', 'Russian', '', 1, 1, 1, 123)
 AliceLocalizer('test01', 'Russian', '', 1, 2, 2, 123)  
 
 
-**Subject Instructions ** 
+**Subject Instructions** 
 You will hear passages from Alice in Wonderland. They will be played in your native language, a foreign language, or in a scrambled way. In any case, pay close attention to what you are listening to. Note that at the beginning, middle, and end, there will be periods of silence, so don't worry if you don't hear anything at certain times during the scan.}  
