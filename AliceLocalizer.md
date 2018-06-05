@@ -66,3 +66,9 @@ AliceLocalizer('test01', 'Russian', 'Afrikaans', 1, 3, 3, 123)
 
 
 2-condition version (without foreign language)  
+AliceLocalizer('test01', 'Russian', '', 1, 1, 1, 123)  
+AliceLocalizer('test01', 'Russian', '', 1, 2, 2, 123)  
+
+
+Subject Instructions  
+You will hear passages from Alice in Wonderland. They will be played in your native language, a foreign language, or in a scrambled way. In any case, pay close attention to what you are listening to. Note that at the beginning, middle, and end, there will be periods of silence, so don't worry if you don't hear anything at certain times during the scan.}  
