@@ -29,6 +29,8 @@ And so on.
 
 
 **Subject Instructions**  
-this experiment, you'll see a sentence and then a comprehension question. Think as clearly as you can about each sentence, so that you can answer the question quickly and accurately.'94  
-Science time!  
+this experiment, you'll see a sentence and then a comprehension question. Think as clearly as you can about each sentence, so that you can answer the question quickly and accurately.'  
+
+
+**Science time!**  
 See science time for complang_shapes!  
