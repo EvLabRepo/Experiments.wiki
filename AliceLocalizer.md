@@ -38,7 +38,7 @@ Langauge you want to use for the foreign condition. If you do not want to includ
 
 **- list**  
 type: integer (1 or 2)  
-Specifies the subset of materials to use. This input (along with subjectID, mainLanguage, and foreignLangauge) must be the same'a0across runs for a subject.  
+Specifies the subset of materials to use. This input (along with subjectID, mainLanguage, and foreignLangauge) must be the same across runs for a subject.  
 
 
 **- run**  
@@ -53,7 +53,7 @@ Specifies the condition block ordering.
 
 **- randSeed**  
 type: integer (any positive integer)  
-Seeds the random number generator. It's only required on the first run. If you use the same randSeed, list, and conditionOrder for two'a0subjects, the same materials will be presented in the same order for those subjects.  
+Seeds the random number generator. It's only required on the first run. If you use the same randSeed, list, and conditionOrder for two subjects, the same materials will be presented in the same order for those subjects.  
 
 
 
