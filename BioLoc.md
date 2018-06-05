@@ -11,7 +11,7 @@ e.g. Franklin: Shared/ev/0_LOCALIZERS/BioLoc
 In Matlab: bioloc2_evlab('subid',[1:4],1,23452345)  
 
 
-**The vector is an array of the numbers 1-4 in some order, fixed for a participant**  
+The vector is an array of the numbers 1-4 in some order, fixed for a participant  
 The middle parameter is the run number 1 2 3 or 4;  
 Final parameter is a random number that should be fixed for a participant.  
 
