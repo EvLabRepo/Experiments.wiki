@@ -23,12 +23,8 @@ python  ProdExpt_TS.py  -s SUBJ -e EXPT -r RUN
  Example:  
  1st run:  python ProdExpt_TS.py -s 1 -e sem -r 1  
  2nd run:  python ProdExpt_TS.py -s 1 -e sem -r 2  
-
-
-** 2nd run:  python ProdExpt_TS.py -s 1 -e phon -r 1**  
-
-
-** 2nd run:  python ProdExpt_TS.py -s 1 -e phon -r 2**  
+ 2nd run:  python ProdExpt_TS.py -s 1 -e phon -r 1  
+ 2nd run:  python ProdExpt_TS.py -s 1 -e phon -r 2 
 
 
 
