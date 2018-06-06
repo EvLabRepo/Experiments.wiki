@@ -24,10 +24,8 @@ Matlab>  AdaptScript('<<subjID>subjID>', <<list>list>, <<run>run>)
  Example:  
  1st run:   AdaptScript ('<<subjID>subjID>', 1, 1)  
  2nd run:   AdaptScript ('<<subjID>subjID>', 1, 2)  
-
-
-**3rd run:   AdaptScript ('<<subjID>subjID>', 1, 3)**  
-4th run:   AdaptScript ('<<subjID>subjID>', 1, 4)  
+ 3rd run:   AdaptScript ('<<subjID>subjID>', 1, 3)   
+ 4th run:   AdaptScript ('<<subjID>subjID>', 1, 4)  
 
 
 
