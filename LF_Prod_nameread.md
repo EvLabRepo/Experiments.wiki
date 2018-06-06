@@ -25,19 +25,15 @@ Matlab>  LF_PROD_nameread('<<subjID>subjID>', <<runNum>runNum>, <<condOrder>cond
 **Typical order of function calls**  
 Example:  
 1st run:  LF_PROD_nameread('<<subjID>subjID>', 1, 2, 'name', 42)  
-2nd run:  
-LF_PROD_nameread('<<subjID>subjID>', 2, 1, 'name', 43)  
 
+2nd run:  LF_PROD_nameread('<<subjID>subjID>', 2, 1, 'name', 43)  
 
-**3rd run:  
-
-
-**LF_PROD_nameread('<<subjID>subjID>', 3, 2, 'name', 44)**  
+3rd run:  LF_PROD_nameread('<<subjID>subjID>', 3, 2, 'name', 44) 
 
 
 
 
-**Subject Instructions  
+**Subject Instructions**
 Name: "Look at the images as they pop up on screen, and name them out loud immediately after you identify them. Try to keep your head as still as possible."  
 Read: "Look at the words as they pop up on screen, and read them out loud. Try to keep your head as still as possible."  
 
