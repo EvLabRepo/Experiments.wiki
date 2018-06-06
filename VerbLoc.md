@@ -22,13 +22,9 @@ Runs in terminal
 **Typical order of function calls**  
  Example:  
  1st run:   python Verbloc_July2015 SUBJID 1  
-
-
-** 2nd run:   python Verbloc_July2015 SUBJID 2**  
-
-
-**3rd run:   python Verbloc_July2015 SUBJID 3**  
-4th run:    python Verbloc_July2015 SUBJID 4  
+ 2nd run:   python Verbloc_July2015 SUBJID 2
+ 3rd run:   python Verbloc_July2015 SUBJID 3  
+ 4th run:    python Verbloc_July2015 SUBJID 4  
 
 
 
