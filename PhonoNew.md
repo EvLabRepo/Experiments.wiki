@@ -21,10 +21,8 @@ python phonoNEW -s SUBJID -r RUN -c COUNTER
  Example:  
  1st run:   PhonoNEW -s SUBJID -r1 -c1  
  2nd run:   PhonoNEW -s SUBJID -r2 -c2  
-
-
-**3rd run:   PhonoNEW -s SUBJID -r3 -c3**  
-4th run:   PhonoNEW -s SUBJID -r4 -c4  
+ 3rd run:   PhonoNEW -s SUBJID -r3 -c3   
+ 4th run:   PhonoNEW -s SUBJID -r4 -c4   
 
 
 
