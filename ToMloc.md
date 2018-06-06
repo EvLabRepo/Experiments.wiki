@@ -34,5 +34,4 @@ fb_sad3('<<subjID>subjID>', <<time>time>, <<run>run>)
 
 
 
-**Dodell-Feder, D., Koster-Hale, J., Bedny, M., Saxe, R., 2011. fMRI item analysis in a theory of mind task. 55, 705'96712. {ield{  
-  
+**Dodell-Feder, D., Koster-Hale, J., Bedny, M., Saxe, R., 2011. fMRI item analysis in a theory of mind task. 55, 705.  
