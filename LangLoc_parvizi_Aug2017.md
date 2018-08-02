@@ -15,19 +15,15 @@ Franklin: Users/Shared/ev/0_LOCALIZERS/EvLab_main_langloc
 
 **Command & Counterbalancing**  
 Runs in MATLAB  
-evlab_langloc_2conds('<<subjID>subjID>', <<set>set>, <run>)  
+evlab_langloc_2conds('<<subjID>subjID>', <<set>set>, <<run>run>)  
 - subjID  = subject ID (any)  
+- set = 1 - 5, depending on i) whether the subject has been scanned on this task before, and ii) how many times they've been scanned. If a subject has been scanned twice, they should have seen sets 1 and then 2, so should be shown set 3 in their current session.
 - run  = run number (1 or 2)  
-- do_rev_order  = sets order of stimuli (0 for original; 1 for reverse)  
-If you wish to run this without the button press task, you can use the command below. All other specifications are the same.  
-
-
-**evlab_langloc_2conds_nobuttonpress('<<subjID>subjID>', <<run>run>, <do_rev_order>)**  
 
 
 **Typical order of function calls**  
-1st run:  evlab_langloc_2conds('<<subjID>subjID>', 1, 0)  
-2nd run:  evlab_langloc_2conds('<<subjID>subjID>', 2, 0)  
+1st run:  evlab_langloc_2conds('<<subjID>subjID>', 1, 1)  
+2nd run:  evlab_langloc_2conds('<<subjID>subjID>', 1, 2)  
 
 
 **Subject Instructions**  
@@ -35,7 +31,4 @@ If you wish to run this without the button press task, you can use the command b
 
 
 **Versions**  
-Current version is called mainfrom062013 (Parvizi) in the Subjects sheet  
-What other versions are usable if a subject has an older scan?  
-- SWNnv also has a 'S-N' contrast. It should be index 4 in the SPM.mat file.  
-  
+Current version is called LangLocAug2017_everySess in the Subjects sheet  
