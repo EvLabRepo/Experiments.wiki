@@ -17,7 +17,7 @@ Franklin: Users/Shared/ev/0_LOCALIZERS/EvLab_main_langloc
 Runs in MATLAB  
 evlab_langloc_2conds('<<subjID>subjID>', <<set>set>, <<run>run>)  
 - subjID  = subject ID (any)  
-- set = 1 - 5, depending on i) whether the subject has been scanned on this task before, and ii) how many times they've been scanned. If a subject has been scanned twice, they should have seen sets 1 and then 2, so should be shown set 3 in their current session.
+- set = 1 - 5, depending on i) whether the subject has been scanned on this task before, and ii) how many times they've been scanned. e.g. If a subject has been scanned twice, they should have seen sets 1 and then 2, so should be shown set 3 in their current session.
 - run  = run number (1 or 2)  
 
 
