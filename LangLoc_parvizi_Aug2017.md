@@ -2,7 +2,7 @@
 
 
 **Brief description**  
-It localizes a subject's language regions :) All participants should get this scan by default. (Ergo, repeat subjects probably already have a previous langloc scan.) Note: there is a version of this experiment specifically intended for aphasic subjects. Please refer to LangLoc_aphasic.  
+This task localizes a subject's language regions :) All participants should get this scan by default. (Ergo, repeat subjects probably already have a previous langloc scan.) Note: there is a version of this experiment specifically intended for aphasic subjects. Please refer to LangLoc_aphasic.  
 
 
 **Time: 6 minutes (179 TR)**  
@@ -10,13 +10,12 @@ Needs 2 runs
 
 
 **Location**  
-Franklin: Users/Shared/ev/  
-DAX:  
+Franklin: Users/Shared/ev/0_LOCALIZERS/EvLab_main_langloc
 
 
 **Command & Counterbalancing**  
 Runs in MATLAB  
-evlab_langloc_2conds('<<subjID>subjID>', <<run>run>, <do_rev_order>)  
+evlab_langloc_2conds('<<subjID>subjID>', <<set>set>, <run>)  
 - subjID  = subject ID (any)  
 - run  = run number (1 or 2)  
 - do_rev_order  = sets order of stimuli (0 for original; 1 for reverse)  
