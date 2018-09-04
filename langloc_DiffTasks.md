@@ -26,5 +26,9 @@ VERSION 4: 454 secs (227 TRs)
 -Compr. questions
 -Instructions: For sentence trials, a comprehension question will be presented. If yes, press 1. If no, press 2. For nonword trials, memory probe.
 
+VERSION 5: 454 secs (227 TRs)
+-Length-matched sentences (matched to comprQs)
+-Instructions: For sentence trials, an additional sentence will be presented all at once. If you interpret the sentiment of the sentence as positive, press 1. If negative, press 2. For nonword trials, memory probe.
+
 OUTPUT = 'langloc_DiffTasks_<subj>_run<#>.mat'
 VariableNames = {'Run' 'Version' 'Set' 'Trial' 'Condition' 'Onset' 'Sentence' 'Probe/Question' 'Response' 'RT'}
