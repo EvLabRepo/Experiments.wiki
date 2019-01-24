@@ -1,32 +1,41 @@
-PARAMETERS
-Subject = subject name
-run = run number (1-8)
-version = task version (a-d)
-set = set of sentences / nonwords (1-4)
+PARAMETERS for the command line:
 
+directory on Franklin: /Users/Shared/ev/langloc_DiffTasks_2/
+>>langloc_DiffTasks(<sessionID>, <run_num>, <version>, <stim_set>)
+or for version 5 (e)
+>>langloc_DiffTasks_V5only(<sessionID>, <run_num>, <version>, <stim_set>)
 
-FUNCTION CALL
-langloc_DiffTasks(subject, run, version, set, order)
-e.g. langloc_DiffTasks('subject123', 1, 'a', 3)
+Subject = sessionID
+run_num = run number (1-10)
+version = task version ('a'-'e')
+stim_set = set of sentences / nonwords (1-5)
+
 *Refer to PARAMETER_NOTES in the task directory for version and set parameters
 
-VERSION 1: 358 secs (179 TRs)
--Hand icon
--Instructions: Press button 1 when you see hand icon
 
-VERSION 2: 406 secs (203 TRs)
+
+VERSION 1 ('a')
+358 secs (179 TRs)
+-Hand icon
+-Instructions: Press button 1 when you see hand icon at the end of every sentence
+
+VERSION 2 ('b')
+406 secs (203 TRs)
 -Memory probe in red (any word in the previous sentence)
 -Instructions: After each sentence a word will display in red. If this word appeared in the previous sentence, press 1. If not, press 2.
 
-VERSION 3: 406 secs (203 TRs)
+VERSION 3 ('c')
+406 secs (203 TRs)
 -Memory probe in red (just the 12th (last) word in the previous sentence)
 -Instructions: After each sentence a word will display in red. If this word appeared as the final word in the previous sentence, press 1. If not, press 2.
 
-VERSION 4: 454 secs (227 TRs)
+VERSION 4 ('d')
+454 secs (227 TRs)
 -Compr. questions
 -Instructions: For sentence trials, a comprehension question will be presented. If yes, press 1. If no, press 2. For nonword trials, memory probe.
 
-VERSION 5: 454 secs (227 TRs)
+VERSION 5 ('e')
+454 secs (227 TRs)
 -Length-matched sentences (matched to comprQs)
 -Instructions: For sentence trials, an additional sentence will be presented all at once. If you interpret the sentiment of the sentence as positive, press 1. If negative, press 2. For nonword trials, memory probe.
 
