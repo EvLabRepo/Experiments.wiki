@@ -3,11 +3,11 @@ PARAMETERS for the command line:
 directory on Franklin: /Users/Shared/ev/langloc_DiffTasks_2/
 
 
-langloc_DiffTasks(<sessionID>, <run_num>, <version>, <stim_set>)
+langloc_DiffTasks(<session_ID>, <run_num>, <version>, <stim_set>)
 
 or for version 5 (e)
 
-langloc_DiffTasks_V5only(<sessionID>, <run_num>, <version>, <stim_set>)
+langloc_DiffTasks_V5only(<session_ID>, <run_num>, <version>, <stim_set>)
 
 Subject = sessionID
 run_num = run number (1-10)
