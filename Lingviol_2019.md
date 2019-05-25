@@ -5,9 +5,9 @@ IPS: 181 TRs
 Location
 e.g. Franklin: Shared/ev/lingviol_2019
 
-Parameter explanation
-MATALB
-EventsRev('<subjID>', <run>, <list>, )
+Parameter explanation:
+Matlab
+lingviol_2019_fmri ('<subjID>', <run>, <list>, )
 
 subjID = subject ID (any)
 run = 1 to 8
