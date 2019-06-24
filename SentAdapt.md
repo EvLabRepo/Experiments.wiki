@@ -8,7 +8,7 @@ Timin: IPS=226 (for TR=2)
 
 
 **Location**  
-Franklin: Shared/ev/ALL ADAPT  
+Franklin: Shared/ev/SentAdapt  
 
 
 **Parameter explanation**  
