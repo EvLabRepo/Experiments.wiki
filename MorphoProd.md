@@ -17,7 +17,7 @@
  **List of subjects run:**
     [MorphoProd_Subjects](https://docs.google.com/spreadsheets/d/1LiddZ73bKHsyGnE6N9WxERulQbmR02v3rJNBkeQcdS8/edit?usp=sharing)
 
- **Runtime:** 240s/run, 5 runs, 20mins long total.
+ **Runtime:** 240s/run, 5 runs, 20mins long total.  IPS = 120 (for TR = 2).
 
  **Inputs:**
    * **subjID:** string of subject ID (eg. 'subj01')
