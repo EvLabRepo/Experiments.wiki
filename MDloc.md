@@ -32,6 +32,9 @@ python gridExp.py SUBJID VERSION FEEDBACK NUMBER COUNTER
 1st run:  python gridExp.py SUBJID  
 2nd run:  python gridExp.py SUBJID  
 
+**Example**
+python gridEXP.py -s FED_20190712a_3T2 -v4 -fy -n1 -c1
+
 
 **Subject Instructions**  
 'In this experiment, you will see a 4x3 grid of squares on the screen. These squares will light up in blue (one or two at a time) in some order. Then you will be shown two grids side-by-side, each with a pattern of blue squares. Your task is to choose which pattern corresponds to the sequence you just saw. Press button 1 to choose the grid on the left and button 2 to choose the one on the right. You will be given feedback after every trial. It's designed to be very difficult so don't worry if you are getting some of them wrong, the important thing is to focus on doing the task and try as hard as you can.'  
