@@ -33,6 +33,7 @@ python gridExp.py SUBJID VERSION FEEDBACK NUMBER COUNTER
 2nd run:  python gridExp.py SUBJID  
 
 **Example**
+
 python gridEXP.py -s FED_20190712a_3T2 -v4 -fy -n1 -c1
 
 
