@@ -29,7 +29,7 @@
           each order. Always start with run 1.
  
  **Instructions:** 
-    This is a sentence completion task, where you will say the correct version of the word following the preamble.  You are to read the preamble to yourself and say the correct version target word out loud.  Please try to move your mouth as little as possible when saying the target word, please mumble or whisper the target word.  About half of the time, you will have to *correct* the target word by either adding or subtracting an 's'.  Please always say the correct version of the target word.
+    This is a sentence completion and grammar correction task, where you will say the correct version of the word following the preamble.  You are to read the preamble to yourself and say the correct version target word out loud.  Please try to move your mouth as little as possible when saying the target word, please mumble or whisper the target word.  About half of the time, you will have to *correct* the target word by either adding or subtracting an 's'.  Please always say the correct version of the target word.
 
     Examples:
       a) Everyday the boy - runs -
