@@ -19,8 +19,11 @@ list = 1-4
 **Typical order of function calls**
 
 Example:
+
 1st run: lingviol_2019_fmri ('<subjID>', 1, 3)
+
 2nd run: lingviol_2019_fmri ('<subjID>', 2, 3)
+
 3rd run: lingviol_2019_fmri ('<subjID>', 3, 3)
 
 (up to 8)
