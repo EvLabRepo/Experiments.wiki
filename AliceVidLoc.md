@@ -3,7 +3,7 @@ IPS = 132 for TR = 2
 4 min 24 s
 
 ## Function Call
-# AliceVidLoc('<subjID>', '<foreignCondition>', <list>, <run>, <condition>, <randseed>)
+### AliceVidLoc('<subjID>', '<foreignCondition>', <list>, <run>, <condition>, <randseed>)
 <subjID> is a string that must be consistent across runs.
 <list> is an integer (either 1 or 2) that must be consistent across runs
 <run> is an integer (either 1 or 2) that must increment (1 then 2)
