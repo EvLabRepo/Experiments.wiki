@@ -17,5 +17,7 @@ IPS = 132 for TR = 2
 
 ## Example Runs
 AliceVidLoc('<subjID>', 1, 1, 1, 383)
+
 AliceVidLoc('<subjID>', 1, 2, 2, 384)
+
 AliceVidLoc('<subjID>', 2, 1, 1, 385)
