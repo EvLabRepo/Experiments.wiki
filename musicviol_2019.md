@@ -1,7 +1,10 @@
 The participant will hear an audio, and then make a judgement on the audio they just heard. They will decided if the audio was 'good' or 'bad'. They make a judgement on the previous audio using the button box, '1' for 'good', and '2' for 'bad'.
 
+##Path
+Franklin: Users/Shared/ev/
+
 ## Run Time
-188s
+188TRs
 
 ## Example function call
 
