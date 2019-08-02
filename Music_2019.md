@@ -1,8 +1,8 @@
 ##Directions
-Please listen to the stimuli and stay awake.
+* Please listen to the stimuli and stay awake.
 
 ##Path
-Franklin: Users/Shared/ev/
+* Franklin: Users/Shared/ev/
 
 ## Run Time
 * 255TRs
