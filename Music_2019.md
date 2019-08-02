@@ -1,9 +1,20 @@
-Please listen to the stimuli.
+##Directions
+Please listen to the stimuli and stay awake.
 
 ##Path
 Franklin: Users/Shared/ev/
 
 ## Run Time
 255TRs
+6 runs
+45mins total
 
 ## Example function call
+Music2019('subjID',1,1,1)
+Music2019('subjID',2,1,1)
+Music2019('subjID',3,1,1)
+Music2019('subjID',4,1,1)
+Music2019('subjID',5,1,1)
+Music2019('subjID',6,1,1)
+
+
