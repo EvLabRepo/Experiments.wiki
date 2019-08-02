@@ -6,7 +6,7 @@
 * Franklin: Users/Shared/ev/
 
 ## Run Time
-* 255TRs (maybe 226?) 225 seemed slightly short.
+* 258TRs?  (not documented anywhere)
 * 6 runs
 * 45mins total
 
