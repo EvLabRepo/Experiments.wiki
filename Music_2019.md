@@ -1,7 +1,7 @@
-##Directions
+## Directions
 * Please listen to the stimuli and stay awake.
 
-##Path
+## Path
 * Franklin: Users/Shared/ev/
 
 ## Run Time
