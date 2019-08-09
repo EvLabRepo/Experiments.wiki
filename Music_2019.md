@@ -12,8 +12,8 @@
 
 ## Example function call
 * music_2019('subjID',1,1,1)
-* music_2019('subjID',2,1,1)
-* music_2019('subjID',3,1,1)
-* music_2019('subjID',4,1,1)
+* music_2019('subjID',2,1,2)
+* music_2019('subjID',3,1,3)
+* music_2019('subjID',4,1,4)
 * music_2019('subjID',5,1,1)
-* music_2019('subjID',6,1,1)
+* music_2019('subjID',6,1,2)
