@@ -1,7 +1,9 @@
 **Location:** 
 /Users/Shared/ev/MDTasks_2015
 
+
 **Arguments:**
+
 subjID: subject id
 
 runNum: run number (1/2)
@@ -10,8 +12,10 @@ theSpeed: 1 = normal (3s), 2 = slow (4s)
 
 IPS should be: normal speed 158, slow speed, 198
 
+
 **Function call**
-arithmeticTaskNew(subjID,runNUm,theSpeed)
+
+arithmeticTaskNew(subjID,runNum,theSpeed)
 
 **Typical order of function calls**
 
