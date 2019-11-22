@@ -1,6 +1,6 @@
-**Location: ** /Users/Shared/ev/MDTasks_2015
+**Location:** /Users/Shared/ev/MDTasks_2015
 
-**# Arguments: **
+**# Arguments:**
 subjID: subject id
 runNum: run number (1/2)
 theSpeed: 1 = normal (3s), 2 = slow (4s)
