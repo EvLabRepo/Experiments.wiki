@@ -41,7 +41,7 @@ VERSION 4 ('d')
 VERSION 5 ('e')
 454 secs (227 TRs)
 -Length-matched sentences (matched to comprQs)
--Instructions: For sentence trials, an additional sentence will be presented all at once. If you interpret the sentiment of the sentence as positive, press 1. If negative, press 2. For nonword trials, memory probe.
+-Instructions: In this version, you will be reading question-answer pairs and sequences of nonwords. For the question-answer pairs, you will see a question (presented all at once) and then the answer (presented one word at a time). Your task is to read the questions and answers attentively. The nonword sequences will be presented one nonword at a time, and your task is to read them attentively. At the end of each trial, you will see a memory probe in red, and you have to decide whether that probe nonword appeared in the preceding sequence. Press 1 for yes, 2 for now.
 
 OUTPUT = 'langloc_DiffTasks_<subj>_run<#>.mat'
 VariableNames = {'Run' 'Version' 'Set' 'Trial' 'Condition' 'Onset' 'Sentence' 'Probe/Question' 'Response' 'RT'}
